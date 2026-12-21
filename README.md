@@ -5,13 +5,16 @@ Steam'deki **the cabin game** için resmî olmayan Türkçe çeviri. by Elcrezo
 ![Kurulum penceresi](ekran.png)
 
 ## Kurulum
+> **Yalnızca exe dosyasını indirmen yeterli:** [the_cabin_game_Turkce_Kurulum.exe](https://github.com/elcrezoo/the-cabin-game-turkce/releases/latest/download/the_cabin_game_Turkce_Kurulum.exe)
+> Bu sayfadaki diğer dosyalara ihtiyacın yok.
+
 1. Oyunu kapat.
-2. **Releases** bölümünden `the_cabin_game_Turkce_Kurulum.exe` dosyasını indirip aç.
+2. Yukarıdaki bağlantıdan exe dosyasını indirip aç.
 3. **Kur** düğmesine bas ve oyunu aç.
 
 Program oyun klasörünü kendisi bulur. Bulamazsa **Seç...** ile göster.
 Program imzasız olduğu için Windows uyarı gösterebilir.
-İstersen aynı yerdeki zip dosyasıyla elle de kurabilirsin; adımlar `OKUBENI.txt` içinde.
+İstersen [Releases](https://github.com/elcrezoo/the-cabin-game-turkce/releases) sayfasındaki zip ile elle de kurabilirsin; adımlar `OKUBENI.txt` içinde.
 
 ## Kaldırma
 Aynı programda **Kaldır** düğmesine bas. Oyunun orijinal dosyaları değiştirilmez, yalnızca yeni dosya eklenir.
