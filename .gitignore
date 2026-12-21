@@ -1,0 +1,6 @@
+*.pak
+*.locres
+*.ufont
+*.exe
+*.zip
+__pycache__/
